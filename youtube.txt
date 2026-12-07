@@ -1,5 +1,6 @@
 r3.sn-tn.googlevideo.com
 rr1.sn-2obg05-c9.googlevideo.com
+rr1.sn-2obg05-cq.googlevideo.com
 rr1.sn-2obg05-j5.googlevideo.com
 rr1.sn-2obg05-ja.googlevideo.com
 rr1.sn-2obg05-ji.googlevideo.com
