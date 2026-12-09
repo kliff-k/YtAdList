@@ -5,3 +5,4 @@ rr2.sn-2obg05-cn.googlevideo.com
 rr2.sn-2obg05-cq.googlevideo.com
 rr2.sn-8p8v-cnce.googlevideo.com
 rr4.sn-2obg05-c4.googlevideo.com
+rr4.sn-bg0e6nlz.googlevideo.com
