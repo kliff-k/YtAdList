@@ -2,6 +2,7 @@ r3.sn-b8u-cnc6.googlevideo.com
 rr1.sn-2obg05-ji.googlevideo.com
 rr1.sn-2obg0c-qc.googlevideo.com
 rr1.sn-b8u-cnc6.googlevideo.com
+rr1.sn-b8u-cnce.googlevideo.com
 rr2.sn-2obg05-co.googlevideo.com
 rr2.sn-2obg05-j5.googlevideo.com
 rr2.sn-2obg05-jh.googlevideo.com
@@ -13,8 +14,10 @@ rr3.sn-b8u-cnc6.googlevideo.com
 rr3.sn-b8u-cnce.googlevideo.com
 rr3.sn-bg0e6n7e.googlevideo.com
 rr4.sn-2obg05-cq.googlevideo.com
+rr4.sn-2obg0c-j1.googlevideo.com
 rr4.sn-2obg0c-qq.googlevideo.com
 rr4.sn-b8u-cnc6.googlevideo.com
+rr4.sn-b8u-cnce.googlevideo.com
 rr4.sn-bg0s7nsl.googlevideo.com
 rr5.sn-2obg05-c9.googlevideo.com
 rr5.sn-2obg05-cn.googlevideo.com
