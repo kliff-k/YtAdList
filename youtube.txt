@@ -1,5 +1,8 @@
 rr1.sn-2obg05-c4.googlevideo.com
 rr1.sn-2obg05-cq.googlevideo.com
+rr1.sn-2obg05-j5.googlevideo.com
+rr1.sn-2obg05-ja.googlevideo.com
+rr1.sn-2obg05-jh.googlevideo.com
 rr1.sn-2obg05-ji.googlevideo.com
 rr1.sn-2obg05-jw.googlevideo.com
 rr1.sn-2obg0c-q5.googlevideo.com
@@ -9,6 +12,7 @@ rr1.sn-b8u-cncd.googlevideo.com
 rr1.sn-b8u-cnce.googlevideo.com
 rr1.sn-bg0e6n7d.googlevideo.com
 rr1.sn-bg0e6ne6.googlevideo.com
+rr1.sn-bg0e6nek.googlevideo.com
 rr1.sn-bg0s7n7l.googlevideo.com
 rr1.sn-bg0s7n7r.googlevideo.com
 rr1.sn-bg0s7nse.googlevideo.com
@@ -16,6 +20,7 @@ rr2.sn-2obg05-co.googlevideo.com
 rr2.sn-2obg05-j3.googlevideo.com
 rr2.sn-2obg05-jh.googlevideo.com
 rr2.sn-2obg05-ji.googlevideo.com
+rr2.sn-2obg0c-jm.googlevideo.com
 rr2.sn-2obg0c-qc.googlevideo.com
 rr2.sn-b8u-cnc6.googlevideo.com
 rr2.sn-b8u-cncd.googlevideo.com
@@ -26,15 +31,20 @@ rr2.sn-bg0e6n7y.googlevideo.com
 rr2.sn-bg0e6nee.googlevideo.com
 rr2.sn-bg0e6nes.googlevideo.com
 rr2.sn-bg0e6nez.googlevideo.com
+rr2.sn-bg0s7n7r.googlevideo.com
+rr2.sn-bg0s7nse.googlevideo.com
 rr3.sn-2obg05-c0.googlevideo.com
 rr3.sn-2obg05-c4.googlevideo.com
 rr3.sn-2obg05-cq.googlevideo.com
 rr3.sn-2obg05-ja.googlevideo.com
 rr3.sn-2obg05-ji.googlevideo.com
 rr3.sn-2obg05-jp.googlevideo.com
+rr3.sn-2obg05-jw.googlevideo.com
 rr3.sn-2obg0c-jm.googlevideo.com
 rr3.sn-2obg0c-jo.googlevideo.com
 rr3.sn-2obg0c-qc.googlevideo.com
+rr3.sn-ajgpv5-54.googlevideo.com
+rr3.sn-ajgpv5-55.googlevideo.com
 rr3.sn-b8u-cnc6.googlevideo.com
 rr3.sn-b8u-cnce.googlevideo.com
 rr3.sn-bg0e6n7d.googlevideo.com
@@ -50,6 +60,7 @@ rr4.sn-2obg05-cn.googlevideo.com
 rr4.sn-2obg05-cq.googlevideo.com
 rr4.sn-2obg05-ji.googlevideo.com
 rr4.sn-2obg05-jw.googlevideo.com
+rr4.sn-2obg05-jx.googlevideo.com
 rr4.sn-2obg0c-j1.googlevideo.com
 rr4.sn-2obg0c-qj.googlevideo.com
 rr4.sn-2obg0c-qq.googlevideo.com
@@ -57,10 +68,13 @@ rr4.sn-b8u-cnc6.googlevideo.com
 rr4.sn-b8u-cnce.googlevideo.com
 rr4.sn-bg0e6n7d.googlevideo.com
 rr4.sn-bg0e6n7y.googlevideo.com
+rr4.sn-bg0e6nlz.googlevideo.com
 rr4.sn-bg0s7nse.googlevideo.com
+rr5.sn-2obg05-c0.googlevideo.com
 rr5.sn-2obg05-c4.googlevideo.com
 rr5.sn-2obg05-cn.googlevideo.com
 rr5.sn-2obg05-j3.googlevideo.com
+rr5.sn-2obg05-ja.googlevideo.com
 rr5.sn-2obg0c-qj.googlevideo.com
 rr5.sn-2obg0c-qq.googlevideo.com
 rr5.sn-b8u-cnc6.googlevideo.com
