@@ -14,6 +14,7 @@ rr4.sn-bg0e6n7k.googlevideo.com
 rr4.sn-bg0e6n7r.googlevideo.com
 rr5.sn-2obg05-jp.googlevideo.com
 rr5.sn-b8u-cnc6.googlevideo.com
+rr5.sn-b8u-cnce.googlevideo.com
 rr5.sn-bg0s7n7l.googlevideo.com
 rr6.sn-b8u-cnc6.googlevideo.com
 rr6.sn-b8u-cnce.googlevideo.com
